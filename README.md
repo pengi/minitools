@@ -20,9 +20,10 @@ Nothing is shared between tools. Installing one tool means running its
 
 ## Tools
 
-| Tool                  | Description                                              |
-|-----------------------|----------------------------------------------------------|
-| [perfctl](perfctl/)   | Tray icon for CPU cooler fan boost and CPU freq boost   |
+| Tool                          | Description                                                               |
+|-------------------------------|---------------------------------------------------------------------------|
+| [perfctl](perfctl/)           | Tray icon for CPU cooler fan boost and CPU freq boost                     |
+| [receiptprint](receiptprint/) | Userscripts: print Google Keep lists and ICA recipes on an Epson TM-T88VI |
 
 ## Note to Claude
 
